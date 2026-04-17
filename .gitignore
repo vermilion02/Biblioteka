@@ -1,0 +1,12 @@
+
+PSServerBiblioteka/config/dbconfig.properties
+target/
+*.class
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+**/nbproject/private/
+**/build/
+**/dist/
